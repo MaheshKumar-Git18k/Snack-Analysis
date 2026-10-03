@@ -1,0 +1,1 @@
+This project delivers a comparative data pipeline analyzing nutritional profiles across items from McDonald’s and Starbucks using PySpark. By consolidating heterogenous schemas across four raw CSV files, standardizing metrics, and categorizing items into Food vs. Drinks, the pipeline performs comparative aggregation to determine healthier options per nutritional levels.
